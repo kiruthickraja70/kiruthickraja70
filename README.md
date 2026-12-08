@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Kiruthick Raja - GenAI Developer">
+</p>
+
+
+
 <p align="center">
   <img src="github-banner.png" width="100%" alt="Kiruthick Raja">
 </p>
