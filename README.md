@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Kiruthick Raja">
+</p>
+
+
 # Hi, I'm Kiruthick Raja 👋
 
 ### Aspiring Generative AI Developer | Full-Stack Developer
